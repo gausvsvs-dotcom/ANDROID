@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F3FF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:layout_marginBottom="20dp">
+
+            <Button
+                android:id="@+id/btnBack"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:text="←"
+                android:textSize="22sp"
+                android:minWidth="0dp"
+                android:padding="0dp" />
+
+            <TextView
+                android:id="@+id/tvJudulForm"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="Tambah Wisata"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="#4F46E5" />
+
+            <Space
+                android:layout_width="50dp"
+                android:layout_height="1dp" />
+
+        </LinearLayout>
+
+        <EditText
+            android:id="@+id/etNamaTempat"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Nama Tempat"
+            android:inputType="text"
+            android:layout_marginBottom="12dp"
+            android:padding="14dp" />
+
+        <EditText
+            android:id="@+id/etKota"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Kota"
+            android:inputType="text"
+            android:layout_marginBottom="12dp"
+            android:padding="14dp" />
+
+        <EditText
+            android:id="@+id/etHargaTiket"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Harga Tiket"
+            android:inputType="number"
+            android:layout_marginBottom="12dp"
+            android:padding="14dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Jam Operasional"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="6dp" />
+
+        <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="20dp">
+
+        <EditText
+            android:id="@+id/etJamBuka"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:hint="Jam Buka"
+            android:focusable="false"
+            android:clickable="true"
+            android:inputType="none"
+            android:padding="14dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="  -  "
+            android:textSize="18sp"
+            android:layout_gravity="center_vertical" />
+
+        <EditText
+            android:id="@+id/etJamTutup"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:hint="Jam Tutup"
+            android:focusable="false"
+            android:clickable="true"
+            android:inputType="none"
+            android:padding="14dp" />
+
+    </LinearLayout>
+
+        <EditText
+            android:id="@+id/etDeskripsi"
+            android:layout_width="match_parent"
+            android:layout_height="120dp"
+            android:hint="Deskripsi"
+            android:gravity="top"
+            android:inputType="textMultiLine"
+            android:layout_marginBottom="20dp"
+            android:padding="14dp" />
+
+        <Button
+            android:id="@+id/btnSimpan"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Simpan"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+</ScrollView>
